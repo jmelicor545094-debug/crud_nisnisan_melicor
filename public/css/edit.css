@@ -1,0 +1,78 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0f0f0f;
+  color: #e0e0e0;
+  padding: 50px;
+}
+
+/* Header style with that blue accent */
+h1 {
+  font-size: 2.5rem;
+  border-left: 6px solid #3498db;
+  padding-left: 15px;
+  margin-bottom: 40px;
+}
+
+/* Container for each Label + Input pair */
+.form-container {
+    max-width: 500px; /* This controls how "short" the inputs are */
+    margin-top: 20px;
+}
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+  display: block;      /* Forces the input to go BELOW the label */
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #bbb;
+}
+
+input {
+    width: 20%;         /* Now 100% of the 500px container, not the whole screen */
+    padding: 12px;
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    color: #fff;
+    border-radius: 8px;
+    box-sizing: border-box; 
+}
+
+input:focus {
+  outline: none;
+  border-color: #3498db;
+  background-color: #222;
+}
+
+/* Button Styling */
+button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 15px 35px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: transform 0.2s, background 0.2s;
+}
+
+button:hover {
+  background-color: #2980b9;
+  transform: translateY(-2px); /* Slight lift effect */
+}
+
+/* Back link styling */
+.back-link {
+  display: inline-block;
+  margin-top: 30px;
+  color: #3498db;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
